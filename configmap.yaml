@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: stremthru-config
+  namespace: seedbox
+data:
+  STREMTHRU_HTTP_PROXY: ""
+  STREMTHRU_TUNNEL: ""
+  STREMTHRU_PROXY_AUTH: "#### YOUR_PROXY_AUTH_HERE ####"
+  STREMTHRU_STORE_AUTH: "*:<provider>:<api_key>"
+  STREMTHRU_DATABASE_URI: "sqlite://./data/stremthru.db"
+  STREMTHRU_LOG_LEVEL: "info"
